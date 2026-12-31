@@ -1,16 +1,18 @@
 -- 1066890's Lua and Manifest Created by Hubcap Manifest
 -- Automobilista 2
--- Created: July 04, 2026 at 13:23:46 EDT
+-- Created: December 31, 2026 at 11:26:33 EST
 -- Website: https://hubcapmanifest.com/
+-- Build: 27814046 (public branch)
+-- Build Date: December 31, 2026 at 10:15:30 EST (1798730130)
 -- Total Depots: 4
--- Total DLCs: 33
+-- Total DLCs: 36
 -- Shared Depots: 3
 
 -- MAIN APPLICATION
 addappid(1066890, 1, "a1ecf0fa8dda29914e48d578e094cd46ba18f823468c088c586523349f68e617") -- Automobilista 2
 -- MAIN APP DEPOTS
 addappid(1066891, 1, "d6f49d09d5511c95e9e8ea45456deb337c87a07d9df1474f781f70dcf3bfae72") -- Automobilista 2 Content
-setManifestid(1066891, "8085389651149838808", 152811616680)
+setManifestid(1066891, "2910608270807301003", 157717171340)
 -- SHARED DEPOTS (from other apps)
 addappid(228984, 1, "df7df98d3134f5e0009d5ebcaaf3bbb91ea2f7cbad81a37a9d16bc1835f57068") -- VC 2012 Redist (Shared from App 228980)
 setManifestid(228984, "2547553897526095397", 13742505)
@@ -52,3 +54,6 @@ addappid(4044670) -- Automobilista 2 - Historical Track Pack Pt3
 addappid(4256590) -- Automobilista 2 - Supercars Pack Pt2
 addappid(4674610) -- Automobilista 2 - Historical Track Pack Pt4
 addappid(4674620) -- Automobilista 2 - Hungaroring
+addappid(4674630) -- Automobilista 2 - Historical Endurance Pack Pt2
+addappid(5936560) -- Automobilista 2 - Circuit du Mans 1971
+addappid(5936580) -- Automobilista 2 - Historical Endurance Pack Pt3
